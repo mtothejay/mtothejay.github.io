@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#F5F0E8"/>
+  <rect x="8" y="8" width="496" height="496" rx="88" fill="none" stroke="#5C7A5E" stroke-width="4" opacity="0.2"/>
+
+  <!-- Central plant sprig -->
+  <g transform="translate(256, 280)">
+    <!-- Stem -->
+    <line x1="0" y1="80" x2="0" y2="-80" stroke="#5C7A5E" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Left leaves -->
+    <path d="M0 40c-40-10-65-45-50-75 25 5 50 30 50 75z" fill="#5C7A5E" fill-opacity="0.15" stroke="#5C7A5E" stroke-width="3"/>
+    <path d="M0 -10c-35-10-55-40-40-65 20 5 40 25 40 65z" fill="#5C7A5E" fill-opacity="0.12" stroke="#5C7A5E" stroke-width="3"/>
+
+    <!-- Right leaves -->
+    <path d="M0 15c40-10 65-45 50-75-25 5-50 30-50 75z" fill="#5C7A5E" fill-opacity="0.15" stroke="#5C7A5E" stroke-width="3"/>
+    <path d="M0 -50c30-8 50-35 38-55-18 5-38 22-38 55z" fill="#5C7A5E" fill-opacity="0.12" stroke="#5C7A5E" stroke-width="3"/>
+
+    <!-- Flower bud at top -->
+    <circle cx="0" cy="-90" r="20" fill="#C4714A" fill-opacity="0.2" stroke="#C4714A" stroke-width="3"/>
+    <circle cx="0" cy="-90" r="8" fill="#C4714A" fill-opacity="0.3"/>
+  </g>
+
+  <!-- Title text -->
+  <text x="256" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#2D4A2F" font-weight="400">
+    the garden
+  </text>
+</svg>

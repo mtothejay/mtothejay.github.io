@@ -1,0 +1,142 @@
+{
+  "months": [
+    {
+      "month": "march",
+      "title": "march",
+      "subtitle": "the waiting begins",
+      "narrative": "Seed starting, stratification, early spring patience. The trays are set up by the warmest window, and every morning you check for the first signs of life. Joséphine watches too — she's not sure what we're waiting for, but she's in.",
+      "tasks": [
+        { "taskId": "mar-001", "text": "start pansy seeds — refrigerate 7 days first, then sow in dark" },
+        { "taskId": "mar-002", "text": "start delphinium seeds — cold stratify 7–14 days" },
+        { "taskId": "mar-003", "text": "start lavender seeds — cold stratify or surface sow cool" },
+        { "taskId": "mar-004", "text": "sow all 30 rosemary seeds — surface sow, expect 30–50% germination" },
+        { "taskId": "mar-005", "text": "set up 72-cell tray with heat mat by the warmest window" },
+        { "taskId": "mar-006", "text": "set up 16-cell tray in a cool spot — no heat pad" },
+        { "taskId": "mar-007", "text": "sow tomato sweetie on march 20 — heat pad, rows 1–4" },
+        { "taskId": "mar-008", "text": "sow calendula, aster, alyssum, marigold on march 20" },
+        { "taskId": "mar-009", "text": "sow snapdragon in 16-tray on march 20 — surface sow, keep cool" },
+        { "taskId": "mar-010", "text": "mist trays daily — never let pellets dry out completely" },
+        { "taskId": "mar-011", "text": "check heat mat temperature — aim for 22–26°C on surface" },
+        { "taskId": "mar-012", "text": "order soil supplies if not yet purchased" }
+      ]
+    },
+    {
+      "month": "april",
+      "title": "april",
+      "subtitle": "something is happening",
+      "narrative": "Sprouts appearing, more seeds going in, the trays filling up. The apartment smells like damp earth and possibility. Every morning there's something new to notice.",
+      "tasks": [
+        { "taskId": "apr-001", "text": "sow april 3 batch: oregano, thyme, chives, basil sweet, parsley (soak 24h)" },
+        { "taskId": "apr-002", "text": "sow april 3 batch: tulsi, thai basil, valerian, yarrow, chamomile" },
+        { "taskId": "apr-003", "text": "sow april 3 batch: swiss chard, mint, shiso (stratify first), kale, lettuce" },
+        { "taskId": "apr-004", "text": "sow lupine april 3 — soak + scarify, handle seeds carefully (toxic)" },
+        { "taskId": "apr-005", "text": "sow echinacea in 16-tray april 3 — stratify 7d, keep dark" },
+        { "taskId": "apr-006", "text": "sow spinach in 16-tray april 3" },
+        { "taskId": "apr-007", "text": "sow arugula april 17" },
+        { "taskId": "apr-008", "text": "check march sowings for sprouts — log any germination" },
+        { "taskId": "apr-009", "text": "thin seedlings if cells have multiple sprouts" },
+        { "taskId": "apr-010", "text": "start researching hardening-off schedule for late april" },
+        { "taskId": "apr-011", "text": "purchase containers and soil ingredients if not yet done" },
+        { "taskId": "apr-012", "text": "mix soil recipes A through G" }
+      ]
+    },
+    {
+      "month": "may",
+      "title": "may",
+      "subtitle": "the balcony opens",
+      "narrative": "Hardening off begins. First trips outside in short visits, then longer. By May 15, everything moves to the balcony for good. Transplant day. The apartment gets its windowsills back.",
+      "tasks": [
+        { "taskId": "may-001", "text": "begin hardening off — 1 hour outside, increasing daily" },
+        { "taskId": "may-002", "text": "fill all containers with their soil mixes" },
+        { "taskId": "may-003", "text": "transplant day may 15 — move everything to the balcony" },
+        { "taskId": "may-004", "text": "direct sow cilantro and dill in C9B" },
+        { "taskId": "may-005", "text": "direct sow nasturtium in C9 — soak seeds 12–24h first" },
+        { "taskId": "may-006", "text": "water everything deeply after transplanting" },
+        { "taskId": "may-007", "text": "set up stakes for tomatoes and delphiniums" },
+        { "taskId": "may-008", "text": "check railing brackets are secure before hanging boxes" },
+        { "taskId": "may-009", "text": "watch overnight temperatures — bring basil inside if below 10°C" },
+        { "taskId": "may-010", "text": "apply slow-release fertilizer to all containers" }
+      ]
+    },
+    {
+      "month": "june",
+      "title": "june",
+      "subtitle": "the garden fills in",
+      "narrative": "Everything is finding its place. The first herbs are ready for snipping, the greens box is producing daily salads, and the flowers are starting to show colour. The balcony feels alive.",
+      "tasks": [
+        { "taskId": "jun-001", "text": "establish watering routine — check containers every morning" },
+        { "taskId": "jun-002", "text": "begin harvesting lettuce, arugula, and spinach" },
+        { "taskId": "jun-003", "text": "pinch basil flowers as they appear" },
+        { "taskId": "jun-004", "text": "succession sow cilantro every 3 weeks" },
+        { "taskId": "jun-005", "text": "deadhead pansies and marigolds for continuous bloom" },
+        { "taskId": "jun-006", "text": "check tomato supports — tie up new growth" },
+        { "taskId": "jun-007", "text": "watch for aphids on nasturtiums and kale" },
+        { "taskId": "jun-008", "text": "first chamomile harvest — pick flowers when petals fold back" }
+      ]
+    },
+    {
+      "month": "july",
+      "title": "july",
+      "subtitle": "abundance",
+      "narrative": "Peak harvest. The tomatoes are ripening, the basil is lush, and there are more herbs than you know what to do with. The balcony smells incredible in the evening heat.",
+      "tasks": [
+        { "taskId": "jul-001", "text": "harvest tomatoes as they ripen — check daily" },
+        { "taskId": "jul-002", "text": "make pesto with the basil abundance" },
+        { "taskId": "jul-003", "text": "deadhead flowers weekly" },
+        { "taskId": "jul-004", "text": "increase watering in heat — morning and evening if needed" },
+        { "taskId": "jul-005", "text": "harvest lavender when buds show colour — dry in bundles" },
+        { "taskId": "jul-006", "text": "dry chamomile and calendula for winter tea" },
+        { "taskId": "jul-007", "text": "check mint hasn't escaped its isolation pot" },
+        { "taskId": "jul-008", "text": "shade the greens box on very hot afternoons" }
+      ]
+    },
+    {
+      "month": "august",
+      "title": "august",
+      "subtitle": "deep summer",
+      "narrative": "Tomatoes going wild, herbs at their very best. The evenings are long and warm on the balcony. Everything is at its peak, and you're starting to think about what you'll miss when it ends.",
+      "tasks": [
+        { "taskId": "aug-001", "text": "continue daily tomato harvest" },
+        { "taskId": "aug-002", "text": "dry herbs for winter — oregano, thyme, rosemary" },
+        { "taskId": "aug-003", "text": "harvest echinacea flowers for tea" },
+        { "taskId": "aug-004", "text": "cut back leggy alyssum for fresh growth" },
+        { "taskId": "aug-005", "text": "save some calendula seeds for next year" },
+        { "taskId": "aug-006", "text": "watch for powdery mildew in humid weather" },
+        { "taskId": "aug-007", "text": "last succession sowing of arugula and lettuce" },
+        { "taskId": "aug-008", "text": "enjoy the balcony — this is what it was all for" }
+      ]
+    },
+    {
+      "month": "september",
+      "title": "september",
+      "subtitle": "slowing down",
+      "narrative": "Last harvests, seed saving, evenings getting shorter. The tomatoes are slowing down, the herbs are going to seed, and the light changes. Beautiful in a different way.",
+      "tasks": [
+        { "taskId": "sep-001", "text": "harvest remaining tomatoes — green ones can ripen indoors" },
+        { "taskId": "sep-002", "text": "save seeds from marigolds, calendula, nasturtiums" },
+        { "taskId": "sep-003", "text": "final big herb harvest — dry or freeze everything" },
+        { "taskId": "sep-004", "text": "cut back perennials after flowering" },
+        { "taskId": "sep-005", "text": "harvest valerian root if large enough (second year ideal)" },
+        { "taskId": "sep-006", "text": "enjoy the kale — it gets sweeter after cool nights" },
+        { "taskId": "sep-007", "text": "reduce watering as temperatures drop" },
+        { "taskId": "sep-008", "text": "take photos of the balcony before it changes" }
+      ]
+    },
+    {
+      "month": "october",
+      "title": "october",
+      "subtitle": "putting the balcony to bed",
+      "narrative": "Clearing, composting, the quiet of wrapping up. The containers get emptied, the soil gets stored or refreshed, and the balcony returns to stillness. But the seeds are saved, and next year is already forming.",
+      "tasks": [
+        { "taskId": "oct-001", "text": "pull spent annuals and compost" },
+        { "taskId": "oct-002", "text": "empty and clean containers" },
+        { "taskId": "oct-003", "text": "store soil for reuse — refresh with compost in spring" },
+        { "taskId": "oct-004", "text": "bring rosemary and lavender inside if they'll overwinter" },
+        { "taskId": "oct-005", "text": "store seeds in labelled envelopes — cool, dry, dark" },
+        { "taskId": "oct-006", "text": "clean and store stakes, trellises, and brackets" },
+        { "taskId": "oct-007", "text": "reflect on what worked and what you'd change" },
+        { "taskId": "oct-008", "text": "start dreaming about next year's garden" }
+      ]
+    }
+  ]
+}
