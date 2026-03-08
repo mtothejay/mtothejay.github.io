@@ -1,0 +1,71 @@
+{
+  "mixes": [
+    {
+      "mixId": "A",
+      "name": "Lightweight Railing Mix",
+      "usedFor": "C5 (Pansy Parade), C10 (Snapdragon Display)",
+      "containers": ["C5", "C10"],
+      "ratios": { "pottingMix": 60, "compost": 25, "perlite": 15, "sand": 0 },
+      "notes": "Lightweight priority — keep railing weight down."
+    },
+    {
+      "mixId": "B",
+      "name": "Moisture-Retentive Greens Mix",
+      "usedFor": "C3 (Cool Greens Box), C8 (Mint Isolation Pot)",
+      "containers": ["C3", "C8"],
+      "ratios": { "pottingMix": 50, "compost": 30, "perlite": 20, "sand": 0 },
+      "notes": "Moisture-retentive for thirsty greens and mint."
+    },
+    {
+      "mixId": "C",
+      "name": "Mediterranean Drainage Mix",
+      "usedFor": "C2 (Mediterranean Herb Tower)",
+      "containers": ["C2"],
+      "ratios": { "pottingMix": 50, "compost": 20, "perlite": 20, "sand": 10 },
+      "notes": "Excellent drainage for Mediterranean herbs that hate wet feet."
+    },
+    {
+      "mixId": "D",
+      "name": "Rich Tomato & Basil Mix",
+      "usedFor": "C1 (Tomato Tower), C6 (Kitchen Herb Pot)",
+      "containers": ["C1", "C6"],
+      "ratios": { "pottingMix": 50, "compost": 30, "perlite": 20, "sand": 0 },
+      "notes": "Rich and moisture-retentive for heavy feeders."
+    },
+    {
+      "mixId": "E",
+      "name": "Medicinal Garden Mix",
+      "usedFor": "C7 (Medicinal & Dreams)",
+      "containers": ["C7"],
+      "ratios": { "pottingMix": 50, "compost": 25, "perlite": 20, "sand": 5 },
+      "notes": "Good drainage, moderate fertility. Medicinal herbs prefer not-too-rich soil."
+    },
+    {
+      "mixId": "F",
+      "name": "Deep Cottage Flower Mix",
+      "usedFor": "C4 (Cottage Flower Tower)",
+      "containers": ["C4"],
+      "ratios": { "pottingMix": 55, "compost": 25, "perlite": 15, "sand": 5 },
+      "notes": "Deep pot, well-draining. Delphiniums and lupines need depth."
+    },
+    {
+      "mixId": "G",
+      "name": "Lean Nasturtium Mix",
+      "usedFor": "C9 (Nasturtium Rail Pot), C9B (Direct-Sow Floor Pot)",
+      "containers": ["C9", "C9B"],
+      "ratios": { "pottingMix": 60, "compost": 20, "perlite": 15, "sand": 5 },
+      "notes": "Lean mix — nasturtiums prefer low fertility. More flowers, fewer leaves."
+    }
+  ],
+  "shoppingList": {
+    "items": [
+      { "item": "Potting mix", "bagSize": "56.6L bags", "quantity": 3, "cost": 22, "totalCost": 66 },
+      { "item": "Compost / worm castings", "bagSize": "30L bags", "quantity": 3, "cost": 16, "totalCost": 48 },
+      { "item": "Perlite", "bagSize": "20L bags", "quantity": 2, "cost": 18, "totalCost": 36 },
+      { "item": "Coarse horticultural sand", "bagSize": "20L", "quantity": 1, "cost": 8, "totalCost": 8 },
+      { "item": "Slow-release granular fertilizer", "bagSize": "1 bag", "quantity": 1, "cost": 18, "totalCost": 18 }
+    ],
+    "totalCost": 176,
+    "currency": "CAD"
+  }
+}

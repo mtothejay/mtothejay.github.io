@@ -1,0 +1,54 @@
+{
+  "trays": [
+    {
+      "trayId": "72",
+      "label": "72-cell tray",
+      "rows": 12,
+      "cols": 6,
+      "zones": {
+        "heat": { "rows": [1, 2, 3, 4], "label": "Heat pad zone", "description": "Rows 1–4 sit on the heat mat. Tomatoes, basils, marigolds." },
+        "light": { "rows": [5, 6, 7, 8], "label": "Light zone", "description": "Rows 5–8 at room temperature with good light. Herbs and flowers." },
+        "cool": { "rows": [9, 10, 11, 12], "label": "Cool zone", "description": "Rows 9–12 cooler end of the tray. Cool-season crops and stratified seeds." }
+      },
+      "defaultAssignments": [
+        { "cellRange": "72-A1:72-A6", "plantKey": "tomato-sweetie", "note": "Mar 20 — heat pad" },
+        { "cellRange": "72-B1:72-B3", "plantKey": "basil-sweet", "note": "Apr 3 — heat pad" },
+        { "cellRange": "72-B4:72-B6", "plantKey": "basil-thai", "note": "Apr 3 — heat pad" },
+        { "cellRange": "72-C1:72-C3", "plantKey": "basil-tulsi", "note": "Apr 3 — heat pad" },
+        { "cellRange": "72-C4:72-C6", "plantKey": "marigold", "note": "Mar 20 — heat pad" },
+        { "cellRange": "72-D1:72-D6", "plantKey": "marigold", "note": "Mar 20 — heat pad overflow" },
+        { "cellRange": "72-E1:72-E3", "plantKey": "oregano", "note": "Apr 3" },
+        { "cellRange": "72-E4:72-E6", "plantKey": "thyme", "note": "Apr 3" },
+        { "cellRange": "72-F1:72-F3", "plantKey": "chives", "note": "Apr 3" },
+        { "cellRange": "72-F4:72-F6", "plantKey": "parsley", "note": "Apr 3 — soak 24h" },
+        { "cellRange": "72-G1:72-G3", "plantKey": "chamomile", "note": "Apr 3 — surface sow, mist only" },
+        { "cellRange": "72-G4:72-G6", "plantKey": "yarrow", "note": "Apr 3 — surface sow" },
+        { "cellRange": "72-H1:72-H3", "plantKey": "valerian", "note": "Apr 3 — surface sow" },
+        { "cellRange": "72-H4:72-H6", "plantKey": "shiso", "note": "Apr 3 — stratify 7–10d first" },
+        { "cellRange": "72-I1:72-I3", "plantKey": "calendula", "note": "Mar 20" },
+        { "cellRange": "72-I4:72-I6", "plantKey": "aster", "note": "Mar 20" },
+        { "cellRange": "72-J1:72-J3", "plantKey": "alyssum", "note": "Mar 20" },
+        { "cellRange": "72-J4:72-J6", "plantKey": "mint", "note": "Apr 3 — surface sow" },
+        { "cellRange": "72-K1:72-K3", "plantKey": "arugula", "note": "Apr 17" },
+        { "cellRange": "72-K4:72-K6", "plantKey": "kale", "note": "Apr 3" },
+        { "cellRange": "72-L1:72-L3", "plantKey": "swiss-chard", "note": "Apr 3" },
+        { "cellRange": "72-L4:72-L6", "plantKey": "delphinium", "note": "NOW — stratify 7–14d" }
+      ]
+    },
+    {
+      "trayId": "16",
+      "label": "16-cell tray",
+      "rows": 4,
+      "cols": 4,
+      "zones": {
+        "cool": { "rows": [1, 2, 3, 4], "label": "Cool zone", "description": "Entire 16-tray kept cool. No heat pad. Snapdragons, echinacea, spinach, lettuce." }
+      },
+      "defaultAssignments": [
+        { "cellRange": "16-A1:16-A4", "plantKey": "snapdragon", "note": "Mar 20 — surface sow, NO heat pad" },
+        { "cellRange": "16-B1:16-B4", "plantKey": "echinacea", "note": "Apr 3 — stratify 7d, keep dark" },
+        { "cellRange": "16-C1:16-C4", "plantKey": "spinach", "note": "Apr 3" },
+        { "cellRange": "16-D1:16-D4", "plantKey": "lettuce", "note": "Apr 3 — surface sow" }
+      ]
+    }
+  ]
+}
